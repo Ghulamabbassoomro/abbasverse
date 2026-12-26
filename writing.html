@@ -1,52 +1,438 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ghulam Abbas Khan Soomro — Writing</title>
+
+<title>Writing, Film Reviews & Articles | Ghulam Abbas Soomro</title>
+
+<meta name="description" content="Film reviews, journalism, cultural commentary and personal writing by Ghulam Abbas Soomro. Exploring cinema, storytelling and the world through a filmmaker's perspective.">
+
+<meta name="author" content="Ghulam Abbas Soomro">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://www.abbasverse.com/writing.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Script & Verse | Ghulam Abbas Soomro">
+<meta property="og:description" content="Film criticism, journalism, culture and personal writing by Ghulam Abbas Soomro.">
+<meta property="og:url" content="https://www.abbasverse.com/writing.html">
+<meta property="og:site_name" content="Abbasverse">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,400&family=Playfair+Display:ital,wght@0,400;1,400&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Playfair+Display:ital,wght@0,400;1,400&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
-body{
-  background:#14100c;color:#e8e2d8;
-  font-family:'Montserrat',sans-serif;font-weight:300;
-  overflow-x:hidden;cursor:none;
+
+html {
+  scroll-behavior:smooth;
 }
-#cur,#cur-ring{position:fixed;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);}
-#cur{width:8px;height:8px;background:#e8e2d8;mix-blend-mode:difference;}
-#cur-ring{width:36px;height:36px;border:1px solid rgba(232,226,216,0.3);transition:width .35s,height .35s,border-color .35s;}
-body.hovering #cur-ring{width:60px;height:60px;border-color:rgba(232,226,216,0.6);}
+
+body{
+  background:#14100c;
+  color:#e8e2d8;
+  font-family:'Montserrat',sans-serif;
+  font-weight:300;
+  overflow-x:hidden;
+  cursor:none;
+}
+
+#cur,#cur-ring{
+  position:fixed;
+  border-radius:50%;
+  pointer-events:none;
+  z-index:9999;
+  transform:translate(-50%,-50%);
+}
+
+#cur{
+  width:8px;
+  height:8px;
+  background:#e8e2d8;
+  mix-blend-mode:difference;
+}
+
+#cur-ring{
+  width:36px;
+  height:36px;
+  border:1px solid rgba(232,226,216,0.3);
+  transition:width .35s,height .35s,border-color .35s;
+}
+
+body.hovering #cur-ring{
+  width:60px;
+  height:60px;
+  border-color:rgba(232,226,216,0.6);
+}
 
 nav{
-  position:fixed;top:0;left:0;right:0;z-index:800;
-  display:flex;justify-content:space-between;align-items:center;padding:1.8rem 3rem;
-  background:rgba(20,16,12,0.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(232,226,216,0.07);
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  z-index:800;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1.8rem 3rem;
+  background:rgba(20,16,12,0.85);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(232,226,216,0.07);
 }
-.logo{font-family:'Playfair Display',serif;font-size:14px;color:#e8e2d8;text-decoration:none;letter-spacing:.3em;text-transform:uppercase;}
 
-header{padding:10rem 3rem 4rem;max-width:1000px;}
-h1{font-family:'Playfair Display',serif;font-size:clamp(3rem,6vw,6rem);font-weight:400;line-height:1.1;}
-h1 em{font-style:italic;color:rgba(200,170,100,0.5);}
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:14px;
+  color:#e8e2d8;
+  text-decoration:none;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+}
 
-.write-grid{display:grid;grid-template-columns:1.2fr 0.8fr;gap:6rem;padding:0 3rem 10rem;}
-.literary-block{margin-bottom:5rem;}
-.section-tag{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(200,170,100,0.5);margin-bottom:1.5rem;display:block;}
+nav .back-link{
+  font-size:8.5px;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  text-decoration:none;
+  color:rgba(232,226,216,0.5);
+}
+
+header{
+  padding:10rem 3rem 4rem;
+  max-width:1000px;
+}
+
+h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(3rem,6vw,6rem);
+  font-weight:400;
+  line-height:1.1;
+}
+
+h1 em{
+  font-style:italic;
+  color:rgba(200,170,100,0.5);
+}
+
+.write-grid{
+  display:grid;
+  grid-template-columns:1.2fr 0.8fr;
+  gap:6rem;
+  padding:0 3rem 10rem;
+}
+
+.literary-block{
+  margin-bottom:5rem;
+}
+
+.section-tag{
+  font-size:9px;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  color:rgba(200,170,100,0.7);
+  margin-bottom:1.5rem;
+  display:block;
+}
+
 .poem{
-  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;line-height:2.2;
-  color:rgba(232,226,216,0.8);white-space:pre-line;border-left:1px solid rgba(200,170,100,0.3);
-  padding-left:2.5rem;margin-bottom:4rem;
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:1.4rem;
+  line-height:2.2;
+  color:rgba(232,226,216,0.8);
+  white-space:pre-line;
+  border-left:1px solid rgba(200,170,100,0.3);
+  padding-left:2.5rem;
+  margin-bottom:4rem;
 }
+
 .script-excerpt{
-  font-family:'Courier New', Courier, monospace;font-size:.9rem;background:rgba(232,226,216,0.02);
-  border:1px solid rgba(232,226,216,0.08);padding:3rem;line-height:1.6;color:rgba(232,226,216,0.7);
+  font-family:'Courier New', Courier, monospace;
+  font-size:.9rem;
+  background:rgba(232,226,216,0.02);
+  border:1px solid rgba(232,226,216,0.08);
+  padding:3rem;
+  line-height:1.6;
+  color:rgba(232,226,216,0.7);
 }
-.char{text-align:center;text-transform:uppercase;margin:1.5rem 0 0.2rem;letter-spacing:0.1em;}
-.parenthetical{text-align:center;font-style:italic;font-size:.8rem;margin-bottom:.2rem;}
-.dialogue{max-width:300px;margin:0 auto 1.5rem;text-align:left;}
+
+.char{
+  text-align:center;
+  text-transform:uppercase;
+  margin:1.5rem 0 0.2rem;
+  letter-spacing:0.1em;
+}
+
+.parenthetical{
+  text-align:center;
+  font-style:italic;
+  font-size:.8rem;
+  margin-bottom:.2rem;
+}
+
+.dialogue{
+  max-width:300px;
+  margin:0 auto 1.5rem;
+  text-align:left;
+}
+
+/* EDITORIAL SECTION */
+
+.editorial{
+  padding:5rem 3rem 8rem;
+  border-top:1px solid rgba(232,226,216,0.1);
+}
+
+.editorial-heading{
+  max-width:1000px;
+  margin-bottom:4rem;
+}
+
+.editorial-heading h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.5rem,5vw,4rem);
+  font-weight:400;
+  line-height:1.2;
+  margin-bottom:1rem;
+}
+
+.editorial-heading p{
+  font-size:.8rem;
+  line-height:1.9;
+  color:rgba(232,226,216,0.5);
+  max-width:600px;
+}
+
+.editorial-nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:2rem;
+  margin:2rem 0 5rem;
+}
+
+.editorial-nav a{
+  color:rgba(232,226,216,0.55);
+  text-decoration:none;
+  font-size:9px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  padding-bottom:.6rem;
+  border-bottom:1px solid rgba(200,170,100,0.3);
+  transition:color .3s;
+}
+
+.editorial-nav a:hover{
+  color:#c8aa64;
+}
+
+.review{
+  max-width:900px;
+  padding:4rem 0 5rem;
+  border-top:1px solid rgba(232,226,216,0.12);
+  scroll-margin-top:100px;
+}
+
+.review-category{
+  font-size:9px;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  color:#c8aa64;
+  margin-bottom:1.5rem;
+}
+
+.review h3{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2rem,4vw,3.2rem);
+  line-height:1.25;
+  font-weight:400;
+  margin-bottom:1.5rem;
+}
+
+.review-subtitle{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.5rem;
+  line-height:1.5;
+  color:rgba(232,226,216,0.55);
+  margin-bottom:2rem;
+}
+
+.review-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:1.5rem;
+  padding:1.2rem 0;
+  border-top:1px solid rgba(232,226,216,0.1);
+  border-bottom:1px solid rgba(232,226,216,0.1);
+  margin-bottom:2rem;
+  font-size:9px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:rgba(232,226,216,0.5);
+}
+
+.review-rating{
+  color:#c8aa64;
+}
+
+.review-note{
+  font-size:9px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:rgba(232,226,216,0.4);
+  margin-bottom:3rem;
+}
+
+.review-body{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.4rem;
+  line-height:1.9;
+  color:rgba(232,226,216,0.85);
+  max-width:760px;
+}
+
+.review-body p{
+  margin-bottom:1.8rem;
+}
+
+.review-body h4{
+  font-family:'Playfair Display',serif;
+  font-size:1.65rem;
+  font-weight:400;
+  margin:3rem 0 1.3rem;
+  color:#e8e2d8;
+  line-height:1.4;
+}
+
+.review-body strong{
+  color:#c8aa64;
+  font-weight:500;
+}
+
+.author-credit{
+  border-top:1px solid rgba(232,226,216,0.1);
+  margin-top:3rem;
+  padding-top:1.5rem;
+}
+
+.author-credit span{
+  font-size:9px;
+  letter-spacing:.25em;
+  text-transform:uppercase;
+  color:#c8aa64;
+}
+
+.author-credit p{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.15rem;
+  color:rgba(232,226,216,0.6);
+  margin-top:.5rem;
+}
+
+footer{
+  border-top:1px solid rgba(232,226,216,0.08);
+  padding:3rem;
+  text-align:center;
+  font-size:9px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:rgba(232,226,216,0.4);
+}
+
+@media(max-width:750px){
+  nav{
+    padding:1.4rem 1.5rem;
+  }
+
+  header{
+    padding:9rem 1.5rem 3rem;
+  }
+
+  .write-grid{
+    grid-template-columns:1fr;
+    gap:2rem;
+    padding:0 1.5rem 5rem;
+  }
+
+  .script-excerpt{
+    padding:2rem 1.3rem;
+  }
+
+  .editorial{
+    padding:4rem 1.5rem 5rem;
+  }
+
+  .editorial-nav{
+    gap:1.2rem;
+  }
+
+  .review{
+    padding:3rem 0 4rem;
+  }
+
+  .review-body{
+    font-size:1.3rem;
+  }
+
+  .review-meta{
+    gap:1rem;
+  }
+}
+
+@media(hover:none){
+  body{
+    cursor:auto;
+  }
+
+  #cur,#cur-ring{
+    display:none;
+  }
+}
 </style>
+
+<!-- ARTICLE STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Review",
+      "headline": "Harry Potter and the Philosopher's Stone Review: Rediscovering the Magic Through a New Lens",
+      "author": {
+        "@type": "Person",
+        "name": "Ghulam Abbas Soomro"
+      },
+      "datePublished": "2026-12-26",
+      "itemReviewed": {
+        "@type": "TVSeries",
+        "name": "Harry Potter and the Philosopher's Stone",
+        "datePublished": "2026"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "4.5",
+        "bestRating": "5"
+      },
+      "url": "https://www.abbasverse.com/writing.html#harry-potter-review"
+    },
+    {
+      "@type": "Article",
+      "headline": "The Further Mis-Adventures of Cliff Booth: When Nothing Happens, Yet Everything Works",
+      "author": {
+        "@type": "Person",
+        "name": "Ghulam Abbas Soomro"
+      },
+      "datePublished": "2026-12-26",
+      "url": "https://www.abbasverse.com/writing.html#cliff-booth-review"
+    }
+  ]
+}
+</script>
+
 </head>
+
 <body>
 
 <div id="cur"></div>
@@ -54,17 +440,22 @@ h1 em{font-style:italic;color:rgba(200,170,100,0.5);}
 
 <nav>
   <a href="index.html" class="logo">Abbasverse</a>
-  <a href="index.html" style="font-size:8.5px;letter-spacing:.3em;text-transform:uppercase;text-decoration:none;color:rgba(232,226,216,0.5);">Back to gateway</a>
+  <a href="index.html" class="back-link">Back to gateway</a>
 </nav>
 
 <header>
   <h1>Script &<br><em>Verse</em></h1>
 </header>
 
+<!-- ORIGINAL WRITING PORTFOLIO -->
+
 <div class="write-grid">
+
   <div>
+
     <div class="literary-block">
       <span class="section-tag">Verse Portfolio</span>
+
       <div class="poem">
         I carry two countries in one passport.
         Two languages in one silence.
@@ -78,6 +469,7 @@ h1 em{font-style:italic;color:rgba(200,170,100,0.5);}
 
     <div class="literary-block">
       <span class="section-tag">Screenplay Sample</span>
+
       <div class="script-excerpt">
         FADE IN:
         <br><br>
@@ -88,29 +480,243 @@ h1 em{font-style:italic;color:rgba(200,170,100,0.5);}
         This is ABBAS. Deliberate. Watching.
         <br>
         He speaks into a recorder.
+
         <div class="char">ABBAS</div>
         <div class="parenthetical">(softly)</div>
-        <div class="dialogue">Every frame holds a structural choice. We only choose what we let them see.</div>
+
+        <div class="dialogue">
+          Every frame holds a structural choice. We only choose what we let them see.
+        </div>
       </div>
     </div>
+
   </div>
 
   <div>
+
     <span class="section-tag">The Philosophy</span>
-    <p style="font-size:.85rem;line-height:1.9;color:rgba(232,226,216,0.5);">Writing is the base platform for everything I direct. Screenplays, treatments, poetry, and reflective notes allow me to build structural parameters before ever picking up a camera block.</p>
+
+    <p style="font-size:.85rem;line-height:1.9;color:rgba(232,226,216,0.5);">
+      Writing is the base platform for everything I direct. Screenplays, treatments, poetry, and reflective notes allow me to build structural parameters before ever picking up a camera block.
+    </p>
+
   </div>
+
 </div>
 
+
+<!-- EDITORIAL DESK: FILM REVIEWS AND ARTICLES -->
+
+<section class="editorial" id="editorial">
+
+  <div class="editorial-heading">
+
+    <span class="section-tag">Film · Journalism · Culture</span>
+
+    <h2>The Editorial Desk</h2>
+
+    <p>
+      Reviews, observations and stories about cinema, culture and the world around us. Written from the perspective of a filmmaker, journalist and someone who simply loves a good story.
+    </p>
+
+  </div>
+
+  <div class="editorial-nav">
+    <a href="#harry-potter-review">Harry Potter</a>
+    <a href="#cliff-booth-review">Cliff Booth</a>
+  </div>
+
+
+  <!-- REVIEW 01: HARRY POTTER -->
+
+  <article class="review" id="harry-potter-review">
+
+    <div class="review-category">
+      Film & Television Reviews / 01
+    </div>
+
+    <h3>
+      Harry Potter and the Philosopher's Stone Review: Rediscovering the Magic Through a New Lens
+    </h3>
+
+    <p class="review-subtitle">
+      Revisiting a world I grew up with, and discovering what happens when the magic finally has more room to breathe.
+    </p>
+
+    <div class="review-meta">
+      <span>Ghulam Abbas Soomro</span>
+      <span>26 December 2026</span>
+      <span>Television</span>
+      <span class="review-rating">★★★★½ 4.5/5</span>
+    </div>
+
+    <div class="review-note">
+      A spoiler-free review · Opening two episodes
+    </div>
+
+    <div class="review-body">
+
+      <p>
+        I cannot quite put my finger on exactly what I liked about it, or what I didn't. So I'm just going to express how I felt watching it, without getting into spoilers.
+      </p>
+
+      <p>
+        It started so well. The combination of the real world and the magical world was so seamless. Perhaps that is something I particularly appreciate as a filmmaker. Creating a world that I used to wonder about while watching films has always fascinated me. But there was something I used to question when watching the Harry Potter films as a child: how does all of this magic affect the real world? Or does it perhaps exist only in someone's head? Here, the transition felt so smooth, without losing the magic I remember from watching the films at that same age.
+      </p>
+
+      <p>
+        But does making that transition so seamless take away some of the magic? I'm not entirely sure.
+      </p>
+
+      <h4>Growing Up With Harry Potter</h4>
+
+      <p>
+        I think this is the perfect series for someone like me, who grew up as the Harry Potter films were being released and quite literally grew up with them as they grew up with me. Now, with this series, we get to experience that world all over again, but with a different feeling.
+      </p>
+
+      <p>
+        And the liberties they have taken to fill in the gaps! My God. All those explanations I wanted, like Harry meeting Hagrid and what happens afterwards, keeping the owl, and the scenes with Dudley and his family. All those little things that used to bother me as a child have been addressed, expanded upon and given so much more time.
+      </p>
+
+      <h4>Perhaps This Story Needed More Time</h4>
+
+      <p>
+        That's when I realised why I absolutely adored this. It has more time. Perhaps this story was always meant to be told as a series.
+      </p>
+
+      <p>
+        It gave me that feeling of wanting to rewatch something again and again, which I have always experienced with films and still do. Perhaps not quite in the same way here, because there was so much new material that I wanted to see what they would come up with next, rather than immediately rewatching the episode. Although I might still do that.
+      </p>
+
+      <p>
+        For now, though, it's perfect, and I cannot wait for the rest of the series.
+      </p>
+
+      <h4>A Few Reservations</h4>
+
+      <p>
+        I am still a little hesitant about some of the interpretations of the characters. They feel different from their film counterparts, including all three of the main characters, McGonagall and even Dumbledore. But I'm hopeful.
+      </p>
+
+      <p>
+        A solid <strong>4.5 out of 5</strong> from me. I'm keeping that half star aside, just in case the series surprises me enough to earn the full five.
+      </p>
+
+    </div>
+
+    <div class="author-credit">
+      <span>Written by</span>
+      <p>Ghulam Abbas Soomro</p>
+    </div>
+
+  </article>
+
+
+  <!-- REVIEW 02: CLIFF BOOTH -->
+
+  <article class="review" id="cliff-booth-review">
+
+    <div class="review-category">
+      Film Reviews / 02
+    </div>
+
+    <h3>
+      The Further Mis-Adventures of Cliff Booth: When Nothing Happens, Yet Everything Works
+    </h3>
+
+    <p class="review-subtitle">
+      A film that breaks the conventional rules of screenwriting, gives its character room to simply exist, and somehow makes you want more.
+    </p>
+
+    <div class="review-meta">
+      <span>Ghulam Abbas Soomro</span>
+      <span>26 December 2026</span>
+      <span>Film</span>
+      <span>Brad Pitt · David Fincher · Quentin Tarantino</span>
+    </div>
+
+    <div class="review-note">
+      Film Review
+    </div>
+
+    <div class="review-body">
+
+      <p>
+        For almost half of the movie, there is no real conflict, nothing for our character to be anxious about. He is just hanging out, loving his life. Then why am I watching?
+      </p>
+
+      <p>
+        It is breaking the rules of screenwriting. Even him working in the theatre and the bar, with close-up shots of his routine, waking up, going to work, and all those little everyday moments. I love it. I adore it.
+      </p>
+
+      <p>
+        Do I want to be that character? Hell yeah. Do I like what I am watching? Hell yeah.
+      </p>
+
+      <p>
+        It could have been a perfect television episode where they set things up for the second one. But that goes to the genius of Quentin Tarantino's writing, David Fincher's direction, and Brad Pitt as an amazing actor who carries so much charisma.
+      </p>
+
+      <p>
+        The dialogues, the interactions, and all these subgenre elements. I love it so much. It's what I wanted, it's what I got, and I wanted more. More. Unfortunately, it had to come to an end.
+      </p>
+
+      <p>
+        It is still a film, after all. The ending was satisfying, although perhaps not quite as satisfying as the hype had led me to expect. Maybe that's why I didn't like it as much. But perhaps this film, with its laid-back approach, was always leading us there.
+      </p>
+
+      <p>
+        And it is one of the best films for me this year. Easily in my top five, or top seven.
+      </p>
+
+    </div>
+
+    <div class="author-credit">
+      <span>Written by</span>
+      <p>Ghulam Abbas Soomro</p>
+    </div>
+
+  </article>
+
+</section>
+
+
+<footer>
+  © 2026 Abbasverse · Ghulam Abbas Soomro
+</footer>
+
+
 <script>
-const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
+const cur=document.getElementById('cur');
+const ring=document.getElementById('cur-ring');
+
 let mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
-(function updateRing(){rx+=(mx-rx)*.15;ry+=(my-ry)*.15;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(updateRing);})();
+
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;
+  my=e.clientY;
+  cur.style.left=mx+'px';
+  cur.style.top=my+'px';
+});
+
+(function updateRing(){
+  rx+=(mx-rx)*.15;
+  ry+=(my-ry)*.15;
+  ring.style.left=rx+'px';
+  ring.style.top=ry+'px';
+  requestAnimationFrame(updateRing);
+})();
 
 document.querySelectorAll('a').forEach(el=>{
-  el.addEventListener('mouseenter',()=>{document.body.classList.add('hovering');});
-  el.addEventListener('mouseleave',()=>{document.body.classList.remove('hovering');});
+  el.addEventListener('mouseenter',()=>{
+    document.body.classList.add('hovering');
+  });
+
+  el.addEventListener('mouseleave',()=>{
+    document.body.classList.remove('hovering');
+  });
 });
 </script>
+
 </body>
 </html>
