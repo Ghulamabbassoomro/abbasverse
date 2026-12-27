@@ -53,7 +53,7 @@ nav.solid{background:rgba(14,12,10,0.93);backdrop-filter:blur(14px);-webkit-back
 .nav-hire:hover{border-color:rgba(232,226,216,0.5) !important;color:rgba(232,226,216,0.9) !important;}
 /* Mobile nav */
 @media(max-width:700px){
-  .nav-wm,.nav-r .nav-links-wrap{display:none;}
+  .nav-wm{display:none;}nav{flex-wrap:wrap;gap:.5rem;}.nav-r{display:contents;}.nav-links-wrap{order:3;width:100%;justify-content:space-between;gap:1rem!important;}.nav-links-wrap a{font-size:8px;}
   nav{padding:1.2rem 1.4rem;}
   .nav-logo{font-size:11px;}
   .nav-hire{display:block;}
@@ -319,11 +319,16 @@ footer{background:#0a0907;padding:2.2rem 2.5rem;display:grid;grid-template-colum
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.23,1,.32,1),transform .8s cubic-bezier(.23,1,.32,1);}
 .rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
 .rv.in{opacity:1;transform:translateY(0);}
+.mas{columns:3;column-gap:4px;margin-top:2.5rem}.mas figure{break-inside:avoid;margin:0 0 4px;position:relative;overflow:hidden;background:#1c1917;cursor:pointer}.mas figure span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:8px;letter-spacing:.3em;color:rgba(232,226,216,.2);text-transform:uppercase}.mas img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.23,1,.32,1),filter .5s;filter:saturate(.92)}.mas figure:hover img{transform:scale(1.04);filter:none}@media(max-width:700px){.mas{columns:2}}.wr-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:1rem}.wr-card{display:block;padding:2rem;border:1px solid rgba(232,226,216,.1);background:rgba(232,226,216,.025);text-decoration:none;color:inherit;transition:border-color .3s}.wr-card:hover{border-color:rgba(200,170,95,.45)}.wr-card span{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(200,170,95,.8)}.wr-card h3{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:400;margin:.8rem 0}.wr-card p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.2rem;line-height:1.7;color:rgba(232,226,216,.85)}.wr-card b{display:block;margin-top:1rem;font-size:9px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:rgba(200,170,95,.9)}
+.ig-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;margin-top:2.5rem;align-items:start}.ig-box{min-height:640px;border:1px solid rgba(232,226,216,.1);background:rgba(232,226,216,.02);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem}.ig-box iframe{width:100%;height:640px;border:0}.ig-box button{font:400 10px 'Montserrat',sans-serif;letter-spacing:.35em;text-transform:uppercase;color:#e8e2d8;background:none;border:1px solid rgba(232,226,216,.35);padding:1rem 2.2rem;cursor:pointer}.ig-box small{font-size:10px;color:rgba(232,226,216,.5)}
+#lbx{position:fixed;inset:0;background:rgba(14,12,10,.97);z-index:990;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .4s}#lbx.open{opacity:1;pointer-events:all}#lbx img{max-width:90vw;max-height:80vh;object-fit:contain}#lbx p{margin-top:1rem;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(232,226,216,.6)}
+@media(max-width:700px){.wr-grid,.ig-grid{grid-template-columns:1fr}#ireland,#instagram{padding:4rem 1.4rem!important}}
 </style>
 </head>
 <body>
 
 <div class="grain"></div>
+<div id="lbx" onclick="this.classList.remove('open')"><img id="lbi" alt=""><p id="lbc"></p></div>
 <div id="cur"></div>
 <div id="cur-ring"></div>
 
@@ -339,7 +344,7 @@ footer{background:#0a0907;padding:2.2rem 2.5rem;display:grid;grid-template-colum
     <div class="nav-links-wrap" style="display:flex;align-items:center;gap:1.8rem;">
       <a href="photography.html">Photography</a>
       <a href="#filmmaker">Film</a>
-      <a href="#writer">Writing</a>
+      <a href="writing.html">Writing</a>
     </div>
     <a href="#hire" class="nav-hire">Hire me</a>
   </div>
@@ -407,7 +412,7 @@ footer{background:#0a0907;padding:2.2rem 2.5rem;display:grid;grid-template-colum
 <section id="photography">
   <div class="photo-header rv">
     <div class="sec-big-dark">Photographer<em>?</em></div>
-    <div class="photo-note">I photograph what the eye almost misses — fashion, editorial, abstract, documentary, landscape. Shot across Germany and Pakistan. Available for commissions.</div>
+    <div class="photo-note">I photograph what the eye almost misses — fashion, editorial, abstract, documentary, landscape. Shot across Ireland, Germany and Pakistan. Available for commissions.</div>
   </div>
   <div class="photo-exhibition rv d1">
     <div class="ph-slide-col" id="phSlideCol">
@@ -425,6 +430,14 @@ footer{background:#0a0907;padding:2.2rem 2.5rem;display:grid;grid-template-colum
     </div>
   </div>
   <div class="ph-cta rv d2"><a href="photography.html">View the full archive →</a></div>
+</section>
+
+<!-- IRELAND EDITORIAL -->
+<section id="ireland" style="background:#0e0c0a;padding:4rem 2.5rem;">
+  <div class="rv"><div class="sec-big" style="font-size:clamp(2.8rem,7vw,9rem);">Editorial<br><em>&amp; Fashion</em></div>
+  <p class="body-text" style="max-width:520px;margin-top:1.2rem">Model shoots made in Ireland.</p></div>
+  <div class="mas"></div>
+  <div class="ph-cta" style="padding:1.5rem 0 0"><a href="photography.html#ireland" style="color:rgba(232,226,216,.6);border-color:rgba(232,226,216,.3)">See the full series →</a></div>
 </section>
 
 <!-- EXHIBITION STRIP -->
@@ -535,7 +548,7 @@ footer{background:#0a0907;padding:2.2rem 2.5rem;display:grid;grid-template-colum
     <div class="rv d2">
       <p class="yt-note">Click any project to watch</p>
       <div class="yt-embed" id="videoPlayer">
-        <iframe id="mainIframe" src="https://www.youtube.com/embed/wWwEkPcEDZE" allowfullscreen title="Film by Ghulam Abbas Khan Soomro" loading="lazy"></iframe>
+        <iframe id="mainIframe" src="https://www.youtube-nocookie.com/embed/wWwEkPcEDZE" allowfullscreen title="Film by Ghulam Abbas Khan Soomro" loading="lazy"></iframe>
       </div>
     </div>
   </div>
@@ -599,15 +612,15 @@ footer{background:#0a0907;padding:2.2rem 2.5rem;display:grid;grid-template-colum
     <p class="cine-desc">Travel films, aesthetic video essays, visual logs — the work that shows what I see and how I move through the world with a camera.</p>
   </div>
   <div class="cine-grid rv d1">
-    <div class="cine-cell"><iframe src="https://www.youtube.com/embed/lZyTSFhRu18" allowfullscreen loading="lazy" title="Cinematography reel"></iframe></div>
-    <div class="cine-cell"><iframe src="https://www.youtube.com/embed/XxE0W0HoXGo" allowfullscreen loading="lazy" title="Travel film Germany"></iframe></div>
-    <div class="cine-cell"><iframe src="https://www.youtube.com/embed/Z59q-iAj2yU" allowfullscreen loading="lazy" title="Cinematic travel log"></iframe></div>
-    <div class="cine-cell"><iframe src="https://www.youtube.com/embed/yoC-CkckblY" allowfullscreen loading="lazy" title="Christmas in Darmstadt"></iframe></div>
-    <div class="cine-cell"><iframe src="https://www.youtube.com/embed/BlU-lymjzzM" allowfullscreen loading="lazy" title="Cinematography edit"></iframe></div>
-    <div class="cine-cell"><iframe src="https://www.youtube.com/embed/PzuvSq_ANzk" allowfullscreen loading="lazy" title="Video essay"></iframe></div>
-    <div class="cine-cell"><iframe src="https://www.youtube.com/embed/QFHCFqL9U1E" allowfullscreen loading="lazy" title="Aesthetic reel"></iframe></div>
-    <div class="cine-cell"><iframe src="https://www.youtube.com/embed/BW6G0BniL3s" allowfullscreen loading="lazy" title="Short film edit"></iframe></div>
-    <div class="cine-cell cine-wide"><iframe src="https://www.youtube.com/embed/ZuJ8M4TDLNU" allowfullscreen loading="lazy" title="Cinematic reel"></iframe></div>
+    <div class="cine-cell"><iframe src="https://www.youtube-nocookie.com/embed/lZyTSFhRu18" allowfullscreen loading="lazy" title="Cinematography reel"></iframe></div>
+    <div class="cine-cell"><iframe src="https://www.youtube-nocookie.com/embed/XxE0W0HoXGo" allowfullscreen loading="lazy" title="Travel film Germany"></iframe></div>
+    <div class="cine-cell"><iframe src="https://www.youtube-nocookie.com/embed/Z59q-iAj2yU" allowfullscreen loading="lazy" title="Cinematic travel log"></iframe></div>
+    <div class="cine-cell"><iframe src="https://www.youtube-nocookie.com/embed/yoC-CkckblY" allowfullscreen loading="lazy" title="Christmas in Darmstadt"></iframe></div>
+    <div class="cine-cell"><iframe src="https://www.youtube-nocookie.com/embed/BlU-lymjzzM" allowfullscreen loading="lazy" title="Cinematography edit"></iframe></div>
+    <div class="cine-cell"><iframe src="https://www.youtube-nocookie.com/embed/PzuvSq_ANzk" allowfullscreen loading="lazy" title="Video essay"></iframe></div>
+    <div class="cine-cell"><iframe src="https://www.youtube-nocookie.com/embed/QFHCFqL9U1E" allowfullscreen loading="lazy" title="Aesthetic reel"></iframe></div>
+    <div class="cine-cell"><iframe src="https://www.youtube-nocookie.com/embed/BW6G0BniL3s" allowfullscreen loading="lazy" title="Short film edit"></iframe></div>
+    <div class="cine-cell cine-wide"><iframe src="https://www.youtube-nocookie.com/embed/ZuJ8M4TDLNU" allowfullscreen loading="lazy" title="Cinematic reel"></iframe></div>
   </div>
 </section>
 
@@ -702,26 +715,25 @@ footer{background:#0a0907;padding:2.2rem 2.5rem;display:grid;grid-template-colum
 
 <!-- WRITER -->
 <section id="writer">
-  <div class="rv"><div class="sec-big" style="color:#e8e2d8;opacity:.82;">Writer<em style="color:rgba(200,170,95,0.4)">?</em></div></div>
-  <div class="two-col" style="margin-top:3rem;">
-    <div class="rv d1">
-      <p class="poetry-label">— Abbas Writes —</p>
-      <div class="poetry-box">Whenever I try to capture something, I can't help but capture loneliness, detachment, looking from the outside, or isolation. Maybe it's just reflecting my phase in life, but who to blame? The people with whom you invested so much of your energy just to be with them, or just life? Where everyone is hanging around the other with an agenda, that this would lead me to this, which is also fine and the way this world works. But what happened to genuine connections? Or are those ones just made in school? Or maybe I am looking at it wrong, or doing something wrong? Whenever I try to capture something, somehow I end up capturing distance.</div>
-    </div>
-    <div class="rv d2">
-      <p class="poetry-label">Bench — Abbas Writes —</p>
-      <div class="poetry-box">The idea of having a bench outside, in a park, or in a balcony or roof is such a soothing one because it has a different comfort. You can't sit on it for long enough but the momentarily comfort does trump a lot of comfortable chairs. You automatically start talking about life on it, big issues, small issues, the idea of having tea sounds so intriguing or just taking it in the outdoor air in its truest form especially in winters.
+  <div class="rv"><div class="sec-big" style="color:#e8e2d8;opacity:.82;">Writer<em style="color:rgba(200,170,95,0.4)">?</em></div>
+  <p class="body-text" style="max-width:560px;margin-top:1.2rem">Film reviews, small observations from life in Ireland, journalism and poetry.</p></div>
+  <p class="poetry-label" style="margin-top:3rem">Film reviews</p>
+  <div class="wr-grid rv d1">
+    <a class="wr-card" href="writing.html#harry-potter"><span>Television · No spoilers</span><h3>Harry Potter and the Philosopher's Stone</h3><p>I cannot quite put my finger on exactly what I liked about it, or what I didn't. So I'm just going to express how I felt watching it. It started so well. The combination of the real world and the magical world was so seamless.</p><b>4.5 / 5 · Continue reading →</b></a>
+    <a class="wr-card" href="writing.html#cliff-booth"><span>Film · Character study</span><h3>The Further Mis-Adventures of Cliff Booth</h3><p>For almost half of the movie, there is no real conflict, nothing for our character to be anxious about. He is just hanging out, loving his life. Then why am I watching?</p><b>One of my favourites of the year · Continue reading →</b></a>
+  </div>
+  <p class="poetry-label" style="margin-top:3rem">Notes from Ireland</p>
+  <a class="wr-card rv" href="writing.html#ireland" style="max-width:760px"><span>Observations · Articles · Journalism</span><h3>Small things, written down</h3><p>Pieces written here in Ireland: not news, mostly the small moments that are easy to walk past. New pieces are on the way.</p><b>Go to the writing page →</b></a>
+  <p class="poetry-label" style="margin-top:3rem">Poetry &amp; short pieces</p>
+  <div class="two-col rv d1">
+    <div><p class="poetry-label">Untitled — Abbas Writes</p><div class="poetry-box">Whenever I try to capture something, I can't help but capture loneliness, detachment, looking from the outside, or isolation. Maybe it's just reflecting my phase in life, but who to blame? The people with whom you invested so much of your energy just to be with them, or just life? Where everyone is hanging around the other with an agenda, that this would lead me to this, which is also fine and the way this world works. But what happened to genuine connections? Or are those ones just made in school? Or maybe I am looking at it wrong, or doing something wrong? Whenever I try to capture something, somehow I end up capturing distance.</div></div>
+    <div><p class="poetry-label">Bench — Abbas Writes</p><div class="poetry-box">The idea of having a bench outside, in a park, or in a balcony or roof is such a soothing one because it has a different comfort. You can't sit on it for long enough but the momentarily comfort does trump a lot of comfortable chairs. You automatically start talking about life on it, big issues, small issues, the idea of having tea sounds so intriguing or just taking it in the outdoor air in its truest form especially in winters.
 
 But perhaps I am not talking about bench at all. People are like that too. You find these amazing people like a breath of fresh air for a short time in your life perhaps whom you share everything with, the connections perhaps doesn't hold for long as "Life happens" but still the conversations the butterflies in stomach of having a new friend with similar interests in shows, movies, books and so on becomes so intriguing that you just can't help it but enjoy it or sometimes mess up too.
 
-Here is to my bench people making an impact in life but with whom perhaps the connection is not the same and to all the new ones making the life exciting.</div>
-    </div>
+Here is to my bench people making an impact in life but with whom perhaps the connection is not the same and to all the new ones making the life exciting.</div></div>
   </div>
-  <div class="rv d2" style="margin-top:2.5rem;">
-    <p style="font-size:7.5px;font-weight:400;letter-spacing:.42em;color:rgba(200,170,95,0.42);text-transform:uppercase;margin-bottom:.9rem;">Screenwriting · Essays · Available for hire</p>
-    <p class="body-text" style="max-width:560px;color:rgba(232,226,216,0.62);">Festival-selected short film scripts. Available for hire — scripts, content, books. I write for the same reason I shoot: because some things can only be said once.</p>
-    <a href="writing.html" class="cta-link" style="color:rgba(200,170,95,0.5)" aria-label="Show more writing"><span class="cl" style="background:rgba(200,170,95,0.3)"></span>Show more</a>
-  </div>
+  <a href="writing.html" class="cta-link" style="color:rgba(200,170,95,0.7)"><span class="cl" style="background:rgba(200,170,95,0.4)"></span>All writing</a>
 </section>
 
 <hr class="rule">
@@ -744,6 +756,17 @@ Here is to my bench people making an impact in life but with whom perhaps the co
       </div>
     </div>
   </div>
+</section>
+
+<!-- INSTAGRAM LIVE -->
+<section id="instagram" style="background:#0e0c0a;padding:5rem 2.5rem;">
+  <div class="rv"><div class="sec-big" style="font-size:clamp(2.8rem,7vw,9rem);">Live from<br><em>Instagram</em></div></div>
+  <div class="ig-grid rv d1">
+    <div><p class="body-text">Everything I post on Instagram shows up here automatically: new shoots, behind the scenes, work in progress.</p>
+    <a class="cta-link" href="https://www.instagram.com/ghulamabbasphotography/" target="_blank" rel="noopener"><span class="cl"></span>@ghulamabbasphotography</a></div>
+    <div class="ig-box" id="igBox"><button onclick="loadIG()">Load live feed</button><small>Loads content from Instagram (Meta).</small></div>
+  </div>
+  <!-- Want a wider grid? Create a free widget (behold.so, elfsight.com, snapwidget.com) and paste its snippet here. -->
 </section>
 
 <!-- MARQUEE -->
@@ -842,7 +865,7 @@ setInterval(()=>{
 
 // ── FILM PLAYER ──
 function playFilm(id){
-  document.getElementById('mainIframe').src='https://www.youtube.com/embed/'+id+'?autoplay=1';
+  document.getElementById('mainIframe').src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1';
 }
 
 // ── NAV ──
@@ -851,6 +874,12 @@ window.addEventListener('scroll',()=>document.getElementById('nav').classList.to
 // ── SCROLL REVEAL ──
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');}),{threshold:.07});
 document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+
+// ── LIGHTBOX / IRELAND GALLERY / INSTAGRAM ──
+function lb(s,c){document.getElementById('lbi').src=s;document.getElementById('lbc').textContent=c;document.getElementById('lbx').classList.add('open');}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('lbx').classList.remove('open');});
+document.querySelectorAll('.mas').forEach(m=>{for(let i=1;i<=15;i++){const f=document.createElement('figure');f.style.aspectRatio='2/3';f.innerHTML='<span>cork'+i+'.jpg</span><img src="assets/cork'+i+'.jpg" alt="Editorial and fashion photography, Ireland — Cork '+i+'" loading="lazy" decoding="async">';const im=f.querySelector('img');im.onload=()=>f.style.aspectRatio=im.naturalWidth+'/'+im.naturalHeight;im.onerror=()=>im.remove();f.onclick=()=>lb('assets/cork'+i+'.jpg','Cork '+i);m.appendChild(f);}});
+function loadIG(){document.getElementById('igBox').innerHTML='<iframe src="https://www.instagram.com/ghulamabbasphotography/embed" title="Instagram feed @ghulamabbasphotography" loading="lazy" scrolling="yes"></iframe>';}
 </script>
 </body>
 </html>
